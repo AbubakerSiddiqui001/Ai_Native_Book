@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find specs/ -name \"plan.md\" -exec grep -l \"Production-Ready RAG System Improvements\" {} ;)",
+      "Bash(pip install cohere)",
+      "Bash(python ../test_rag_improvements.py)"
+    ]
+  }
+}
